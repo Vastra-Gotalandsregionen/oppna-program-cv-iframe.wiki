@@ -1,4 +1,6 @@
-#sidebar TableOfContents
+
+
+1. sidebar TableOfContents
 
 # Introduction 
 
@@ -10,7 +12,7 @@ The user can reach and update the save credential on the settings page of CS-IFr
 
 All site-keys where there is a stored credential will be available for administration for the logged in user.
 
-[[[http://oppna-program-cv-iframe.googlecode.com/svn/wiki/CS-inloggningar.png]]]
+ [ https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-inloggningar.png ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-inloggningar.png ) 
 
 The credential username doesn't have to be the same as the username in the portal. However, it is possible to configure a Site-key so that it has to be the same. If this is the case username isn't editable.
 

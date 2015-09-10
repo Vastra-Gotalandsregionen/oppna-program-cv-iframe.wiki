@@ -1,4 +1,6 @@
-#sidebar TableOfContents
+
+
+1. sidebar TableOfContents
 
 # Introduction 
 
@@ -14,7 +16,7 @@ Site-key administration are reached on the settings page of the CS-Admin portlet
 
 All Site-keys in the portal are displayed in a list.
 
-[[[http://oppna-program-cv-iframe.googlecode.com/svn/wiki/CS-sitekey.png]]]
+ [ https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-sitekey.png ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-sitekey.png ) 
 
 The key is the value used to reference the site-key in code. It also has a title and a description. 
 New Site-key's are created by clicking on the button under the list, every Site-key can be edited and deleted.
@@ -27,7 +29,7 @@ It is often better to inactivate a Site-key first, and later when it is absolute
 
 ##Edit view
 
-[[[http://oppna-program-cv-iframe.googlecode.com/svn/wiki/CS-sitekey_edit.png]]]
+ [ https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-sitekey_edit.png ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-sitekey_edit.png ) 
 
 All values in the Site-key can be changed.
 
@@ -43,4 +45,4 @@ A Site-key has to be activated to be selectable in the CS-IFrame configuration.
 
 This is how it can look inside CS-IFrame configuration:
 
-[[[http://oppna-program-cv-iframe.googlecode.com/svn/wiki/CS-sitekey_dropdown.png]]]
+ [ https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-sitekey_dropdown.png ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-sitekey_dropdown.png ) 

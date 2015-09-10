@@ -1,4 +1,6 @@
-#sidebar TableOfContents
+
+
+1. sidebar TableOfContents
 
 # Introduction 
 
@@ -8,15 +10,15 @@ It is necessary to put some work into understanding the site you want to integra
 
 First CS-IFrame has to know where the target site is. The value provided to the "iFrame Source URL"-field is usually the link to where the login form post it's content.
 
-[[[http://oppna-program-cv-iframe.googlecode.com/svn/wiki/CS-configuration.png]]]
+ [ https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-configuration.png ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-configuration.png ) 
 
-To activate the credential functionality in cs-iframe you have to check "Authenticate" and select a [SiteKey](CSAdmin). 
+To activate the credential functionality in cs-iframe you have to check "Authenticate" and select a  [ SiteKey ]  ( SiteKey ) (CSAdmin). 
 
 You have to configure the field-name for username and password. CS-IFrame provides the values for these fields as dynamic data provided for the user logged into the portal.
 
 For many services this information is not enough, the login form contains hidden field that are necessary to be able to login. This "extra" information can be provided as static key/value pairs as "Hidden variables" 
 
- "key1#value1&key2#value2"
+ "key1#value1&key2value2"
 
 Only static information can be provided in the hidden variables field.
 
@@ -50,6 +52,6 @@ However, there is a way around this restriction. If the external site includes P
 
 Cs-IFrame creates a virtual login form containing the information provided in the configuration. This form is loaded into the IFrame^1^ and then automatically submitted to the same adress as the site we want to integrate does^2^. 
 
-[[[http://oppna-program-cv-iframe.googlecode.com/svn/wiki/CS-how_it_work.png]]]
+ [ https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-how_it_work.png ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-cv-iframe/wiki/CS-how_it_work.png ) 
 
 The reply from the external site are then caught inside the portlet iFrame^3^ and since the action we just did was login, we are logged into the site and can continue to interact with is as a logged in user^4^.
