@@ -3,28 +3,28 @@
 
 # Introduktion 
 
-CS-IFrame portlet ?r en iFrame portlet i grunden, som har ut?kats med m?jligheten att spara inloggnings uppgifter f?r anv?ndare i en databas.
+CS-IFrame portlet är en iFrame portlet i grunden, som har utökats med möjligheten att spara inloggnings uppgifter för användare i en databas.
 
-IFrame tekniken anv?nds f?r komma ?t en existerande extern webbplats. Dessa externa webbtj?nster kr?ver ofta en inloggning f?r att presentera en personaliserad vy av informationen. 
+IFrame tekniken används för komma åt en existerande extern webbplats. Dessa externa webbtjänster kräver ofta en inloggning för att presentera en personaliserad vy av informationen. 
 
-CS-IFrame klarar basic-authentication och enklare formul?r baserade inloggningar. Inloggnings informationen sparas undan efter f?rsta anv?ndningen s? att man automatiskt blir inloggad n?sta g?ng portleten presenteras. 
+CS-IFrame klarar basic-authentication och enklare formulär baserade inloggningar. Inloggnings informationen sparas undan efter första användningen så att man automatiskt blir inloggad nästa gång portleten presenteras. 
 
-# Anv?ndning 
+# Användning 
 
-F?rsta g?ngen man g?r in p? portleten kommer man till "Credential" sk?rmen d?r man skriver in anv?ndarnamn och l?senord f?r den externa webplatsen.
-Om det finns en sparad inloggningsuppgift s? anv?nds dessa och en inloggning g?rs automatiskt. 
+Första gången man går in på portleten kommer man till "Credential" skärmen där man skriver in användarnamn och lösenord för den externa webplatsen.
+Om det finns en sparad inloggningsuppgift så används dessa och en inloggning görs automatiskt. 
 
-Om inloggningen misslyckas tar den externa webbplatsens normala beteende ?ver och man blir vanligtvis h?nvisad till inloggningssidan igen. Dock, denna g?ng ?r det den externa webbplatsens egna inloggningssida och det g?r inte att spara undan inloggnings uppgifterna. S? om felaktiga inloggningsuppgift angivits, eller om inloggningsuppgifterna ?ndrats m?ste man sj?lv g? in p? "Credential" sk?rmen och ?ndra till korrekta uppgifter f?r att f? automatiken att fungera. 
+Om inloggningen misslyckas tar den externa webbplatsens normala beteende över och man blir vanligtvis hänvisad till inloggningssidan igen. Dock, denna gång är det den externa webbplatsens egna inloggningssida och det går inte att spara undan inloggnings uppgifterna. Så om felaktiga inloggningsuppgift angivits, eller om inloggningsuppgifterna ändrats måste man själv gå in på "Credential" skärmen och ändra till korrekta uppgifter för att få automatiken att fungera. 
 
 # Portlet konfiguration 
 
-## Formul?rbaserad inloggning 
+## Formulärbaserad inloggning 
 
-CS-IFrame skapar ett eget inloggnings formul?r, det ?r d?rf?r viktigt att efterlikna original formul?ret tillr?ckligt mycket f?r att inloggningen skall lyckas.
-Det enda dynamiska inneh?ll man kan p?verka ?r anv?ndarnamn och l?senord s? namnen p? dessa formul?r parametrar m?ste konfigureras.
-Vart formul?ret skall skickas beh?ver ocks? konfigureras och om det skall skickas som ett GET eller POST anrop.
+CS-IFrame skapar ett eget inloggnings formulär, det är därför viktigt att efterlikna original formuläret tillräckligt mycket för att inloggningen skall lyckas.
+Det enda dynamiska innehåll man kan påverka är användarnamn och lösenord så namnen på dessa formulär parametrar måste konfigureras.
+Vart formuläret skall skickas behöver också konfigureras och om det skall skickas som ett GET eller POST anrop.
 
-Inloggningsuppgifterna sparas per inloggad anv?ndare och en nyckel f?r typ av inloggnings uppgift (SiteKey). En siteKey kan ?teranv?ndas av flera CS-IFrame portlets om de externa webbplatserna anv?nder samma inloggningsuppgifter (?ven om inloggningsformul?ret ser olika ut).
+Inloggningsuppgifterna sparas per inloggad användare och en nyckel för typ av inloggnings uppgift (SiteKey). En siteKey kan återanvändas av flera CS-IFrame portlets om de externa webbplatserna använder samma inloggningsuppgifter (även om inloggningsformuläret ser olika ut).
 
 ## Lagring av inloggningsuppgifter 
 
@@ -41,12 +41,12 @@ CREATE TABLE usersitecredential
 
 Inloggningsuppgifterna till databasen sparas i Spring konfigurationsfilen "datasource.properties".
 
-L?senorden i usersitecredential krypteras med en reverserbar algoritm (AES). F?r att det skall fungera beh?ver man en nyckel - filen "cv.key".
-Denna nyckelfil skall finnas p? classpath f?r att krypteringen skall fungera.
-Nyckelfilen kan skapas med CryptoUtilImpl som finns med i koden genom att k?ra CryptoUtilImpl som ett frist?ende program.
+Lösenorden i usersitecredential krypteras med en reverserbar algoritm (AES). För att det skall fungera behöver man en nyckel - filen "cv.key".
+Denna nyckelfil skall finnas på classpath för att krypteringen skall fungera.
+Nyckelfilen kan skapas med CryptoUtilImpl som finns med i koden genom att köra CryptoUtilImpl som ett fristående program.
 
-Filen cv.key M?STE hanteras konfidenciellt eftersom alla sparade l?senord kan ?terskapas om man har tillg?ng till den.
+Filen cv.key MÅSTE hanteras konfidenciellt eftersom alla sparade lösenord kan återskapas om man har tillgång till den.
 
-# Utvecklingsmilj? - Liferay & Eclipse 
+# Utvecklingsmiljö - Liferay & Eclipse 
 
-Man beh?ver se till att filen `util-taglib.jar` ligger under `$LIFERAY_HOME\tomcat\lib\ext`
+Man behöver se till att filen `util-taglib.jar` ligger under `$LIFERAY_HOME\tomcat\lib\ext`
